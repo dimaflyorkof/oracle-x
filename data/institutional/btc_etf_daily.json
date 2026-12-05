@@ -1,6 +1,6 @@
 {
   "deployment": "DATA_BRIDGE_ONLY",
-  "generated_at": "2026-12-04T05:29:12+00:00",
+  "generated_at": "2026-12-05T13:38:50+00:00",
   "historical_backtest_authority": false,
   "refresh_errors": {
     "blackrock_ibit": [
@@ -8,15 +8,15 @@
     ],
     "farside_btc_etf_flows": []
   },
-  "source_data_sha256": "ddc24e92c7042b77f5a565de266a55e745b718da7047a45249c885ed97f1ef32",
+  "source_data_sha256": "1b48b69b7a715bc95cacc14e54777383159da9eb2cfe90905d2e618efc9f8632",
   "sources": {
     "blackrock_ibit": {
       "authority": "BlackRock iShares",
-      "holdings_btc": 728740.6396,
-      "market_value_usd": 43506894717.69,
+      "holdings_btc": 720683.5312,
+      "market_value_usd": 38929998296.31,
       "metric": "OFFICIAL_DAILY_HOLDINGS_NOT_NET_FLOW",
-      "reference_date": "2026-12-02",
-      "shares_outstanding": 1281040000.0,
+      "reference_date": "2026-12-03",
+      "shares_outstanding": 1287600000.0,
       "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "status": "ACTIVE",
       "trust_tier": "ISSUER_PRIMARY"
@@ -24,7 +24,7 @@
     "farside_btc_etf_flows": {
       "authority": "Farside Investors",
       "first_date": "2024-01-11",
-      "latest_date": "2026-12-03",
+      "latest_date": "2026-12-04",
       "metric": "REPORTED_DAILY_US_SPOT_BTC_ETF_NET_FLOWS_USD_MILLIONS",
       "missing_values": "NULL_NOT_ZERO",
       "records": [
@@ -14142,6 +14142,25 @@
             "IBIT": -420.4,
             "MSBT": 4.5,
             "Total": -715.6
+          },
+          "quality": "COMPLETE"
+        },
+        {
+          "date": "2026-12-04",
+          "flows_usd_millions": {
+            "ARKB": 6.7,
+            "BITB": -10.5,
+            "BRRR": 0.0,
+            "BTC": 4.3,
+            "BTCO": 0.0,
+            "BTCW": 0.0,
+            "EZBC": 0.0,
+            "FBTC": 0.0,
+            "GBTC": -11.3,
+            "HODL": 0.0,
+            "IBIT": -528.4,
+            "MSBT": 3.5,
+            "Total": -535.7
           },
           "quality": "RECENT_MAY_REVISE"
         }
