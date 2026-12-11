@@ -1,6 +1,6 @@
 {
   "deployment": "DATA_BRIDGE_ONLY",
-  "generated_at": "2026-12-10T20:01:46+00:00",
+  "generated_at": "2026-12-11T21:16:20+00:00",
   "historical_backtest_authority": false,
   "refresh_errors": {
     "blackrock_ibit": [
@@ -8,15 +8,15 @@
     ],
     "farside_btc_etf_flows": []
   },
-  "source_data_sha256": "b3ffd917623af910dd76aacad4a3ac0827592a78c7a916bcd9078bdd985e137f",
+  "source_data_sha256": "f42488f4e59b422a43b2f176eb62298a813a240a91d2c992beeed9df9d11dd24",
   "sources": {
     "blackrock_ibit": {
       "authority": "BlackRock iShares",
-      "holdings_btc": 711065.3092,
-      "market_value_usd": 36047626503.09,
+      "holdings_btc": 711925.2302,
+      "market_value_usd": 33857903841.1,
       "metric": "OFFICIAL_DAILY_HOLDINGS_NOT_NET_FLOW",
-      "reference_date": "2026-12-09",
-      "shares_outstanding": 1254600000.0,
+      "reference_date": "2026-12-10",
+      "shares_outstanding": 1256760000.0,
       "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "status": "ACTIVE",
       "trust_tier": "ISSUER_PRIMARY"
@@ -24,7 +24,7 @@
     "farside_btc_etf_flows": {
       "authority": "Farside Investors",
       "first_date": "2024-01-11",
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "metric": "REPORTED_DAILY_US_SPOT_BTC_ETF_NET_FLOWS_USD_MILLIONS",
       "missing_values": "NULL_NOT_ZERO",
       "records": [
@@ -14223,6 +14223,25 @@
         },
         {
           "date": "2026-12-10",
+          "flows_usd_millions": {
+            "ARKB": 0.0,
+            "BITB": -8.7,
+            "BRRR": 4.7,
+            "BTC": 0.0,
+            "BTCO": 0.0,
+            "BTCW": 0.8,
+            "EZBC": 5.5,
+            "FBTC": -41.2,
+            "GBTC": -31.3,
+            "HODL": -3.7,
+            "IBIT": 40.8,
+            "MSBT": -7.7,
+            "Total": -40.8
+          },
+          "quality": "COMPLETE"
+        },
+        {
+          "date": "2026-12-11",
           "flows_usd_millions": {
             "ARKB": null,
             "BITB": null,
