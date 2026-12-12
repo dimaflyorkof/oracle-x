@@ -1,6 +1,6 @@
 {
   "deployment": "DATA_BRIDGE_ONLY",
-  "generated_at": "2026-12-11T21:16:20+00:00",
+  "generated_at": "2026-12-12T19:58:19+00:00",
   "historical_backtest_authority": false,
   "refresh_errors": {
     "blackrock_ibit": [
@@ -8,7 +8,7 @@
     ],
     "farside_btc_etf_flows": []
   },
-  "source_data_sha256": "f42488f4e59b422a43b2f176eb62298a813a240a91d2c992beeed9df9d11dd24",
+  "source_data_sha256": "9a02f860e066eedbcb25b9199836f6675332864364134b2c864ce935735bdde6",
   "sources": {
     "blackrock_ibit": {
       "authority": "BlackRock iShares",
@@ -14243,19 +14243,19 @@
         {
           "date": "2026-12-11",
           "flows_usd_millions": {
-            "ARKB": null,
-            "BITB": null,
-            "BRRR": null,
-            "BTC": null,
-            "BTCO": null,
-            "BTCW": null,
-            "EZBC": null,
-            "FBTC": null,
-            "GBTC": null,
-            "HODL": null,
-            "IBIT": null,
-            "MSBT": null,
-            "Total": 0.0
+            "ARKB": 0.0,
+            "BITB": 0.0,
+            "BRRR": 0.0,
+            "BTC": 0.0,
+            "BTCO": 0.0,
+            "BTCW": 0.0,
+            "EZBC": 0.0,
+            "FBTC": -121.4,
+            "GBTC": 0.0,
+            "HODL": 0.0,
+            "IBIT": -75.8,
+            "MSBT": 0.0,
+            "Total": -197.2
           },
           "quality": "RECENT_MAY_REVISE"
         }
