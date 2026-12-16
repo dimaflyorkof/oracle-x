@@ -1,6 +1,6 @@
 {
   "deployment": "DATA_BRIDGE_ONLY",
-  "generated_at": "2026-12-12T19:58:19+00:00",
+  "generated_at": "2026-12-16T00:38:39+00:00",
   "historical_backtest_authority": false,
   "refresh_errors": {
     "blackrock_ibit": [
@@ -8,15 +8,15 @@
     ],
     "farside_btc_etf_flows": []
   },
-  "source_data_sha256": "9a02f860e066eedbcb25b9199836f6675332864364134b2c864ce935735bdde6",
+  "source_data_sha256": "f9cce6e5949a1ad85f0b6aa50aa5dfecfbc6b0da9878ba09f5c39ff8ea11b170",
   "sources": {
     "blackrock_ibit": {
       "authority": "BlackRock iShares",
-      "holdings_btc": 711925.2302,
-      "market_value_usd": 33857903841.1,
+      "holdings_btc": 706991.9805,
+      "market_value_usd": 33107487076.36,
       "metric": "OFFICIAL_DAILY_HOLDINGS_NOT_NET_FLOW",
-      "reference_date": "2026-12-10",
-      "shares_outstanding": 1256760000.0,
+      "reference_date": "2026-12-14",
+      "shares_outstanding": 1255400000.0,
       "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "status": "ACTIVE",
       "trust_tier": "ISSUER_PRIMARY"
@@ -24,7 +24,7 @@
     "farside_btc_etf_flows": {
       "authority": "Farside Investors",
       "first_date": "2024-01-11",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-15",
       "metric": "REPORTED_DAILY_US_SPOT_BTC_ETF_NET_FLOWS_USD_MILLIONS",
       "missing_values": "NULL_NOT_ZERO",
       "records": [
@@ -14256,6 +14256,44 @@
             "IBIT": -75.8,
             "MSBT": 0.0,
             "Total": -197.2
+          },
+          "quality": "COMPLETE"
+        },
+        {
+          "date": "2026-12-14",
+          "flows_usd_millions": {
+            "ARKB": null,
+            "BITB": -3.3,
+            "BRRR": 0.0,
+            "BTC": 37.2,
+            "BTCO": 0.0,
+            "BTCW": 0.0,
+            "EZBC": 0.0,
+            "FBTC": -115.4,
+            "GBTC": -48.0,
+            "HODL": 0.0,
+            "IBIT": -153.9,
+            "MSBT": -5.6,
+            "Total": -289.0
+          },
+          "quality": "COMPLETE"
+        },
+        {
+          "date": "2026-12-15",
+          "flows_usd_millions": {
+            "ARKB": null,
+            "BITB": 0.0,
+            "BRRR": null,
+            "BTC": 0.0,
+            "BTCO": null,
+            "BTCW": null,
+            "EZBC": null,
+            "FBTC": null,
+            "GBTC": 0.0,
+            "HODL": null,
+            "IBIT": null,
+            "MSBT": 0.0,
+            "Total": 0.0
           },
           "quality": "RECENT_MAY_REVISE"
         }
