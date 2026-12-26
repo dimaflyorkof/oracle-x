@@ -1,6 +1,6 @@
 {
   "deployment": "DATA_BRIDGE_ONLY",
-  "generated_at": "2026-12-25T11:43:50+00:00",
+  "generated_at": "2026-12-26T11:13:11+00:00",
   "historical_backtest_authority": false,
   "refresh_errors": {
     "blackrock_ibit": [
@@ -8,15 +8,15 @@
     ],
     "farside_btc_etf_flows": []
   },
-  "source_data_sha256": "b2208883a82002216ea1c9df87ee23ad8ad881fd32444b534417816278586f7d",
+  "source_data_sha256": "b003aefcb4f351ee8d191638025cb93438c95da9efa1cf67bd8fb6851d5c4a00",
   "sources": {
     "blackrock_ibit": {
       "authority": "BlackRock iShares",
-      "holdings_btc": 699886.3938,
-      "market_value_usd": 32693170214.39,
+      "holdings_btc": 702692.2624,
+      "market_value_usd": 34973956587.68,
       "metric": "OFFICIAL_DAILY_HOLDINGS_NOT_NET_FLOW",
-      "reference_date": "2026-12-23",
-      "shares_outstanding": 1234800000.0,
+      "reference_date": "2026-12-24",
+      "shares_outstanding": 1237000000.0,
       "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "status": "ACTIVE",
       "trust_tier": "ISSUER_PRIMARY"
